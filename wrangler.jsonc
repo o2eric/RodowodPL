@@ -1,0 +1,8 @@
+{
+  "name": "rodowod-lewandowski-studio",
+  "compatibility_date": "2026-12-01",
+  "account_id": "6173a8b5ebafa46309a461175a6e96ac",
+  "workers_dev": false,
+  "assets": { "directory": "public" },
+  "routes": [{ "pattern": "rodowod.lewandowski.studio", "custom_domain": true }]
+}
